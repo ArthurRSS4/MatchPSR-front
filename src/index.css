@@ -1,0 +1,18 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+a {
+  font-weight: 500;
+  color: #01A7E1;
+  text-decoration: none;
+}
+a:hover {
+  color: #2B4759;
+  transition: fade-in, 0.5s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
